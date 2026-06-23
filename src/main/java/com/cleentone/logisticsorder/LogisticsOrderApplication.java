@@ -1,0 +1,12 @@
+package com.cleentone.logisticsorder;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class LogisticsOrderApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(LogisticsOrderApplication.class, args);
+    }
+}
